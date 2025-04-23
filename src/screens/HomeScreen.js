@@ -23,7 +23,7 @@ const HomeScreen = ({ navigation }) => {
   const [filter, setFilter] = useState('active');
 
   const handlePrivacyPolicy = () => {
-    Linking.openURL('https://respfoxz.xyz/track-policy');
+    Linking.openURL('https://datatrack.icu/tradepro-policy');
   };
 
 
