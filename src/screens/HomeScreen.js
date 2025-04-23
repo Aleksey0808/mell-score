@@ -6,12 +6,14 @@ import {
   StyleSheet,
   Dimensions,
   ScrollView,
-  Image
+  Image,
+  Linking
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFont } from '../context/FontContext';
 import { ChampionshipContext } from '../context/ChampionshipContext';
 import ChampionshipCard from '../components/ChampionshipCard';
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
 const { width } = Dimensions.get('window');
 
@@ -20,12 +22,20 @@ const HomeScreen = ({ navigation }) => {
   const { championships } = useContext(ChampionshipContext);
   const [filter, setFilter] = useState('active');
 
+  const handlePrivacyPolicy = () => {
+    Linking.openURL('https://respfoxz.xyz/track-policy');
+  };
+
+
   const filteredChampionships = championships.filter(
     (champ) => filter === 'all' || champ.status === filter
   );
 
   return (
     <SafeAreaView style={styles.container}>
+        <TouchableOpacity style={styles.privacy} onPress={handlePrivacyPolicy}>
+          <MaterialIcons name="privacy-tip" size={24} color="black" />
+        </TouchableOpacity>
       <View style={styles.header}>
         <View style={styles.filterButtons}>
           <TouchableOpacity
@@ -99,6 +109,12 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#F6F6F6',
+  },
+  privacy: {
+    position: 'absolute',
+    top: 60,
+    right: 10,
+    zIndex: 3000,
   },
   header: {
     padding: 20,
