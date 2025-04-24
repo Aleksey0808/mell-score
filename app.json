@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Mell Score", 
+    "name": "Team Management",   
     "slug": "mellscore",
     "version": "1.0.0",
     "orientation": "default",
-    "icon": "./assets/logoIos.png",
+    "icon": "./assets/logoIosNew.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/logoIos.png",
+      "image": "./assets/logoIosNew.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -41,7 +41,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logoIos.png",
+        "foregroundImage": "./assets/logoIosNew.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.mescoey",
@@ -50,21 +50,9 @@
       ]
     },
     "web": {
-      "favicon": "./assets/logoIos.png"
+      "favicon": "./assets/logoIosNew.png"
     },
     "plugins": [
-      [
-        "react-native-appsflyer",
-        {
-          "shouldUseStrictMode": false
-        }
-      ],
-      [
-        "onesignal-expo-plugin",
-        {
-          "mode": "production"
-        }
-      ],
       [
         "expo-build-properties",
         {
