@@ -2,7 +2,6 @@ import { AppState, View, Image, StatusBar } from "react-native";
 import React, { useEffect } from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { createStackNavigator } from "@react-navigation/stack";
-import { requestTrackingPermissionsAsync } from "expo-tracking-transparency";
 import { FontProvider } from "./src/context/FontContext";
 import { ChampionshipProvider } from "./src/context/ChampionshipContext";
 import PreviewScreen from "./src/screens/PreviewScreen";
@@ -17,18 +16,6 @@ import EditMatchScreen from "./src/screens/EditMatchScreen";
 const Stack = createStackNavigator();
 
 export default function App() {
-
-  const getPermission = async () => {
-    if (AppState.currentState === "active") {
-      await requestTrackingPermissionsAsync();
-    } else {
-      setTimeout(() => getPermission(), 100);
-    }
-  };
-
-  useEffect(() => {
-    getPermission();
-  }, []);
 
   return (
       <FontProvider>
