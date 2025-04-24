@@ -75,17 +75,7 @@
         "build": {
           "experimental": {
             "ios": {
-              "appExtensions": [
-                {
-                  "targetName": "OneSignalNotificationServiceExtension",
-                  "bundleIdentifier": "com.mescoey.OneSignalNotificationServiceExtension",
-                  "entitlements": {
-                    "com.apple.security.application-groups": [
-                      "group.com.mescoey.onesignal"
-                    ]
-                  }
-                }
-              ]
+          
             }
           }
         }
