@@ -12,8 +12,8 @@ workflows:
         bundle_identifier: com.mescoey
       vars:
         APP_STORE_APPLE_ID: "cyruseustisjd388@gmail.com"
-        APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgeWi7h3P1P90E/CuuKw8/Hnw06OdpxabEOdg3MxFF45KgCgYIKoZIzj0DAQehRANCAAQ8N5rMmU+3Eb2rSMup11XnQpo/j85giwgg6wl9Mj3vjYIvDGQ2p/4fLOJ4CWhkVaYw8b5UxeaX/c/VyjmZ/k5/"
-        APP_STORE_CONNECT_API_KEY_ID: "3AS9MVB94P"
+        APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgv7GY5nx/aWlhrS6jbN3t5FkVikcZOphIHeUtcGA0G12gCgYIKoZIzj0DAQehRANCAAS9avNFeSE7gOzz37bM8BN19swkTmMmBbi3YtDDLnPkfU5k6qJyw6A1foz9j66Y5Y+w7v3swMQXKgcs+t4u7bj8"
+        APP_STORE_CONNECT_API_KEY_ID: "N7TDAR9NCL"
         BUNDLE_ID: "com.mescoey"
         XCODE_WORKSPACE: "TeamManagement.xcworkspace"
         XCODE_SCHEME: "TeamManagement"
