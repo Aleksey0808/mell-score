@@ -30,10 +30,8 @@ workflows:
         script: |
           echo "Copying entitlements files..."
           cp TeamManagement.entitlements ios/TeamManagement/TeamManagement.entitlements
-          cp OneSignalNotificationServiceExtension.entitlements ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
           echo "Copied entitlements files:"
           ls -l ios/TeamManagement/TeamManagement.entitlements
-          ls -l ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
       - name: Set Info.plist values
         script: |
           PLIST=$CM_BUILD_DIR/$XCODE_SCHEME/Info.plist
