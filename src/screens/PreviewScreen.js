@@ -52,24 +52,24 @@ const PreviewScreen = ({ navigation }) => {
   }, [navigation]);
 
   return (
-    <ImageBackground
-      source={require('../../assets/preloader.png')}
-      style={styles.backgroundImg}
-    >
-      <View style={styles.progressContainer}>
-        <Progress.Bar
-          progress={progress} 
-          width={150} 
-          height={15}
-          color="#FCC004" 
-          unfilledColor="#151515" 
-          borderWidth={2} 
-          borderColor='#fff'
-          borderRadius={0} 
-          animated={true} 
-        />
-      </View>
-    </ImageBackground>
+  <ImageBackground
+    source={require('../../assets/preloader.png')}
+    style={styles.backgroundImg}
+  >
+    <View style={styles.progressContainer}>
+      <Progress.Bar
+        progress={progress} 
+        width={150} 
+        height={15}
+        color="#FCC004" 
+        unfilledColor="#151515" 
+        borderWidth={2} 
+        borderColor='#fff'
+        borderRadius={0} 
+        animated={true} 
+      />
+    </View>
+  </ImageBackground>
   );
 };
 
@@ -82,11 +82,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 60, 
   },
-  tab: {
-    position: 'absolute',
-    bottom: 0,
-    right: 20,
-  }
 });
 
 export default PreviewScreen;

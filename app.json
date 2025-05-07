@@ -2,7 +2,7 @@
   "expo": {
     "name": "Team Management",   
     "slug": "mellscore",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "default",
     "icon": "./assets/logoIosNew.png",
     "userInterfaceStyle": "light",
@@ -60,6 +60,12 @@
             "deploymentTarget": "15.1"
           }
         }
+      ],
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
       ]
     ],
     "extra": {
@@ -68,13 +74,23 @@
         "build": {
           "experimental": {
             "ios": {
-          
+              "appExtensions": [
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.mescoey.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.mescoey.onesignal"
+                    ]
+                  }
+                }
+              ]
             }
           }
         }
       }
     },
-    "runtimeVersion": "1.0.0",
+    "runtimeVersion": "1.0.1",
     "updates": {
       "requestHeaders": {
         "expo-channel-name": "mellscore"
